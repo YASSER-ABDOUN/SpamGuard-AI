@@ -1,0 +1,1 @@
+"""SpamGuard local research pipeline."""
